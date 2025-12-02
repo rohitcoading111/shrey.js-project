@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   <div id="main">
+    <div id="home">
+        <div id="nav">
+            <img class="magnet" src="data:image/png;base64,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" alt="">
+               <div id="right">
+            <a href="" class="magnet">our show reel</a>
+            <a href="" class="magnet">menu</a>
+            <i class="ri-menu-add-fill magnet"></i>
+        </div>
+        </div>
+      <div id="homemain">
+        <h1>we make it happen </h1>
+        <div class="headings">
+            <h1 class="hvr">websites</h1>
+            <h1 class="hvr" >apps</h1>
+            <h1 class="hvr" >branding</h1>
+        </div>
+      </div>
+      <div id="homelast">
+        <p>
+        leading digital agency with solid design and developement expertise .<br>  we build resdyme website ,  mobile <br> apps , application and elabroate online buisness plateforms 
+        </p>
+      </div>
+      <div id="featured">
+        <div class="fheading">
+            <h1>featured</h1>
+            <h1>project</h1>
+        </div>
+      </div>
+      <div id="featuredimages">
+        <div id="fleft">
+            <div class="fleftelem">
+                <h3>riyad</h3>
+                <h1>offficial website of riyadh , saudhai arbias capital </h1>
+                <h4>design,developement,product</h4>
+            </div>
+              <div class="fleftelem">
+                <h3>riyad</h3>
+                <h1>offficial website of riyadh , saudhai arbias capital </h1>
+                <h4>design,developement,product</h4>
+            </div>
+              <div class="fleftelem">
+                <h3>riyad</h3>
+                <h1>offficial website of riyadh , saudhai arbias capital </h1>
+                <h4>design,developement,product</h4>
+            </div>
+              <div class="fleftelem last">
+                <h3>riyad</h3>
+                <h1>offficial website of riyadh , saudhai arbias capital </h1>
+                <h4>design,developement,product</h4>
+            </div>
+        </div>
+        <div id="fright">
+            <div class="images">
+                           <img src="https://images.unsplash.com/photo-1692343814412-cbe23ff32765?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=767&q=80"
+                            alt="">
+                        <img src="https://images.unsplash.com/photo-1609428079875-ae186c562aff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=689&q=80"
+                            alt="">
+                        <img src="https://images.unsplash.com/photo-1614633833026-0820552978b6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80"
+                            alt="">
+                        <img src="https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80"
+                            alt="">
+
+            </div>
+        </div>
+      </div>
+     <div class="magnet"> <button>view all produts</button>
+    </div>
+    </div>
+    <div id="dev">
+        <h1> developement and <br> design resources </h1>
+        <p>we regularly release design couces offer advice to newibe designer walk you through creating awseome effeccts and shar source file </p>
+    </div>
+     <div id="slides">
+        <div class="slide">
+        <div class="img">
+          <img src="https://images.unsplash.com/photo-1764416756521-f039ff3263f1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8" alt="">
+        </div>
+        <div class="tag">design cource </div>
+        <h3>how to make epic webste // frontend developement </h3>
+        </div>
+        <div class="slide">
+        <div class="img">
+          <img src="https://images.unsplash.com/photo-1764416756521-f039ff3263f1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8" alt="">
+        </div>
+        <div class="tag">design cource </div>
+        <h3>how to make epic webste // frontend developement </h3>
+        </div>
+        <div class="slide">
+        <div class="img">
+          <img src="https://images.unsplash.com/photo-1764416756521-f039ff3263f1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8" alt="">
+        </div>
+        <div class="tag">design cource </div>
+        <h3>how to make epic webste // frontend developement </h3>
+        </div>
+     </div>
+     <div class="magnet"> <button>view all produts</button>
+    </div>
+   </div>
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/automat/controlkit.js@master/bin/controlKit.min.js"></script>
+
+<!-- Correct Shery.js -->
+<link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css">
+<script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>  
